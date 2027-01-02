@@ -57,10 +57,14 @@ My daily setup is a terminal-first coding agent, starting with **OpenCode**, bac
 3. **Trust, then verify.** If tests, builds, logs, and runtime checks do not pass, it is not done.
 4. **Humans own the merge.** I sign off every release, especially anything touching money or production.
 
+<div align="center">
+
 <img src="https://img.shields.io/badge/ROLE-AI_AGENT_USER-10B981?style=for-the-badge" alt="AI agent user" />
 <img src="https://img.shields.io/badge/WORKFLOW-AGENTIC-0EA5E9?style=for-the-badge" alt="Agentic workflow" />
 <img src="https://img.shields.io/badge/CONTROL-HUMAN_IN_THE_LOOP-F59E0B?style=for-the-badge" alt="Human in the loop" />
 <img src="https://img.shields.io/badge/DRIVER-OPENCODE-1E293B?style=for-the-badge" alt="OpenCode driver" />
+
+</div>
 
 ---
 
