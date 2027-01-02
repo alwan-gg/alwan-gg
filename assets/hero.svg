@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="260" viewBox="0 0 860 260" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Ahmad Alwan Dzaky — Developer, crypto builder, and AI agent user</title>
+  <desc id="heroDesc">A dark terminal-style operator console showing the name Ahmad Alwan Dzaky, the roles Developer, Crypto, Automation and AI Agents, and a live agent session panel.</desc>
+
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060A12"/>
+      <stop offset="0.55" stop-color="#0A111D"/>
+      <stop offset="1" stop-color="#0C1626"/>
+    </linearGradient>
+    <radialGradient id="heroGlow" cx="78%" cy="22%" r="62%">
+      <stop offset="0" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="0.5" stop-color="#0EA5E9" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="heroGlowGreen" cx="12%" cy="86%" r="52%">
+      <stop offset="0" stop-color="#10B981" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="heroGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1B2A3D" stroke-width="1" stroke-opacity="0.42"/>
+    </pattern>
+    <clipPath id="heroClip">
+      <rect x="0.75" y="0.75" width="858.5" height="258.5" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <rect width="860" height="260" fill="url(#heroBg)"/>
+    <rect width="860" height="260" fill="url(#heroGlow)"/>
+    <rect width="860" height="260" fill="url(#heroGlowGreen)"/>
+    <rect y="42" width="860" height="218" fill="url(#heroGrid)"/>
+
+    <!-- Window chrome -->
+    <rect width="860" height="42" fill="#080D16" fill-opacity="0.86"/>
+    <line x1="0" y1="42" x2="860" y2="42" stroke="#1B2A3D" stroke-width="1"/>
+    <circle cx="26" cy="21" r="5" fill="#F87171" fill-opacity="0.82"/>
+    <circle cx="44" cy="21" r="5" fill="#FBBF24" fill-opacity="0.82"/>
+    <circle cx="62" cy="21" r="5" fill="#34D399" fill-opacity="0.82"/>
+    <rect x="88" y="11" width="270" height="21" rx="6" fill="#0B1320" stroke="#18263A"/>
+    <text x="100" y="26" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11.5" fill="#7C8CA5">~/alwan-gg/profile.md</text>
+    <text x="836" y="26" text-anchor="end" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="10.5" letter-spacing="1" fill="#475569">UTF-8 / MAIN</text>
+
+    <!-- Left: operator identity -->
+    <text x="40" y="75" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11.5" letter-spacing="0.6" fill="#34D399">$ ./operator.sh --whoami</text>
+    <text x="38" y="122" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="37" font-weight="700" letter-spacing="0.8" fill="#F8FAFC">AHMAD ALWAN DZAKY</text>
+    <text x="40" y="152" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" font-weight="700" letter-spacing="0.3" fill="#38BDF8">Developer  //  Crypto · Automation · AI Agents</text>
+    <text x="40" y="178" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11.5" fill="#94A3B8">TypeScript · Python · Next.js · Node.js · Trading Tools</text>
+
+    <!-- Chips -->
+    <g font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1.1" text-anchor="middle">
+      <rect x="40" y="198" width="138" height="29" rx="8" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.48"/>
+      <text x="109" y="216.5" fill="#6EE7B7">AI AGENT USER</text>
+
+      <rect x="188" y="198" width="140" height="29" rx="8" fill="#0EA5E9" fill-opacity="0.12" stroke="#0EA5E9" stroke-opacity="0.48"/>
+      <text x="258" y="216.5" fill="#7DD3FC">HUMAN IN LOOP</text>
+
+      <rect x="338" y="198" width="156" height="29" rx="8" fill="#94A3B8" fill-opacity="0.09" stroke="#94A3B8" stroke-opacity="0.34"/>
+      <text x="416" y="216.5" fill="#CBD5E1">OPEN TO COLLAB</text>
+    </g>
+
+    <!-- Right: agent session panel -->
+    <rect x="584" y="58" width="244" height="174" rx="13" fill="#070C15" fill-opacity="0.94" stroke="#1E2D42" stroke-width="1.2"/>
+    <text x="600" y="80" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="1.5" fill="#64748B">AGENT.SESSION</text>
+    <circle cx="806" cy="76.5" r="3.2" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+
+    <g font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="10.3">
+      <text x="600" y="104" fill="#94A3B8"><tspan fill="#34D399">$</tspan><tspan> agent attach --operator alwan</tspan></text>
+      <text x="600" y="126" fill="#94A3B8"><tspan fill="#34D399">[ok]</tspan><tspan> context loaded</tspan></text>
+      <text x="600" y="148" fill="#94A3B8"><tspan fill="#34D399">[ok]</tspan><tspan> guardrails armed</tspan></text>
+      <text x="600" y="170" fill="#94A3B8"><tspan fill="#34D399">[ok]</tspan><tspan fill="#7DD3FC"> human</tspan><tspan> in the loop</tspan></text>
+    </g>
+
+    <line x1="600" y1="184" x2="812" y2="184" stroke="#1B2A3D" stroke-width="1"/>
+    <text x="600" y="209" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11.5" fill="#E2E8F0"><tspan fill="#38BDF8">$</tspan><tspan> ship something real</tspan></text>
+    <rect x="750" y="196" width="8" height="15" rx="1.5" fill="#38BDF8">
+      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.48;0.52;0.98;1" dur="1.15s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="0.75" y="0.75" width="858.5" height="258.5" rx="18" fill="none" stroke="#233247" stroke-width="1.5"/>
+</svg>

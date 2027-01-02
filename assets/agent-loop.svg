@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="204" viewBox="0 0 860 204" role="img" aria-labelledby="loopTitle loopDesc">
+  <title id="loopTitle">Agent loop: brief, plan, execute, verify, ship</title>
+  <desc id="loopDesc">A pipeline diagram showing human-directed brief, agent plan and execute, human verify and ship, with a loop back from verify to plan until checks are green.</desc>
+
+  <defs>
+    <linearGradient id="loopBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070C15"/>
+      <stop offset="1" stop-color="#0B1322"/>
+    </linearGradient>
+    <pattern id="loopGrid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M 34 0 L 0 0 0 34" fill="none" stroke="#16243A" stroke-width="1" stroke-opacity="0.45"/>
+    </pattern>
+    <clipPath id="loopClip">
+      <rect x="0.75" y="0.75" width="858.5" height="202.5" rx="18"/>
+    </clipPath>
+    <marker id="loopArrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#64748B"/>
+    </marker>
+    <marker id="loopArrowAmber" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#F59E0B"/>
+    </marker>
+  </defs>
+
+  <g clip-path="url(#loopClip)">
+    <rect width="860" height="204" fill="url(#loopBg)"/>
+    <rect width="860" height="204" fill="url(#loopGrid)"/>
+
+    <!-- Header -->
+    <text x="28" y="32" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="1.6" fill="#F8FAFC">AGENT LOOP</text>
+    <text x="140" y="32" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#64748B">// human-directed, agent-accelerated</text>
+
+    <circle cx="722" cy="28" r="3.6" fill="#38BDF8"/>
+    <text x="732" y="31.5" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="1" fill="#94A3B8">HUMAN</text>
+    <circle cx="793" cy="28" r="3.6" fill="#34D399"/>
+    <text x="803" y="31.5" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="1" fill="#94A3B8">AGENT</text>
+
+    <!-- Connectors -->
+    <g stroke="#64748B" stroke-width="1.5" marker-end="url(#loopArrow)" opacity="0.85">
+      <line x1="174" y1="102" x2="184" y2="102"/>
+      <line x1="336" y1="102" x2="346" y2="102"/>
+      <line x1="498" y1="102" x2="508" y2="102"/>
+      <line x1="660" y1="102" x2="670" y2="102"/>
+    </g>
+
+    <!-- Node 1: BRIEF (human) -->
+    <g>
+      <rect x="28" y="58" width="144" height="88" rx="11" fill="#0A1322" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2"/>
+      <text x="42" y="79" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="8.8" font-weight="700" letter-spacing="1.2" fill="#7DD3FC">HUMAN</text>
+      <text x="42" y="105" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" font-weight="700" letter-spacing="0.4" fill="#F1F5F9">BRIEF</text>
+      <text x="42" y="125" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="9.4" fill="#94A3B8">goal + constraints</text>
+    </g>
+
+    <!-- Node 2: PLAN (agent) -->
+    <g>
+      <rect x="190" y="58" width="144" height="88" rx="11" fill="#0A1322" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.2"/>
+      <text x="204" y="79" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="8.8" font-weight="700" letter-spacing="1.2" fill="#6EE7B7">AGENT</text>
+      <text x="204" y="105" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" font-weight="700" letter-spacing="0.4" fill="#F1F5F9">PLAN</text>
+      <text x="204" y="125" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="9.4" fill="#94A3B8">research + design</text>
+    </g>
+
+    <!-- Node 3: EXECUTE (agent) -->
+    <g>
+      <rect x="352" y="58" width="144" height="88" rx="11" fill="#0A1322" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.2"/>
+      <text x="366" y="79" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="8.8" font-weight="700" letter-spacing="1.2" fill="#6EE7B7">AGENT</text>
+      <text x="366" y="105" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" font-weight="700" letter-spacing="0.4" fill="#F1F5F9">EXECUTE</text>
+      <text x="366" y="125" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="9.4" fill="#94A3B8">code · tests · docs</text>
+    </g>
+
+    <!-- Node 4: VERIFY (human) -->
+    <g>
+      <rect x="514" y="58" width="144" height="88" rx="11" fill="#0A1322" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2"/>
+      <text x="528" y="79" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="8.8" font-weight="700" letter-spacing="1.2" fill="#7DD3FC">HUMAN</text>
+      <text x="528" y="105" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" font-weight="700" letter-spacing="0.4" fill="#F1F5F9">VERIFY</text>
+      <text x="528" y="125" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="9.4" fill="#94A3B8">diff · build · smoke</text>
+    </g>
+
+    <!-- Node 5: SHIP (human) -->
+    <g>
+      <rect x="676" y="58" width="144" height="88" rx="11" fill="#0A1322" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2"/>
+      <text x="690" y="79" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="8.8" font-weight="700" letter-spacing="1.2" fill="#7DD3FC">HUMAN</text>
+      <text x="690" y="105" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" font-weight="700" letter-spacing="0.4" fill="#F1F5F9">SHIP</text>
+      <text x="690" y="125" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="9.4" fill="#94A3B8">release + own it</text>
+    </g>
+
+    <!-- Feedback loop: VERIFY -> PLAN -->
+    <path d="M 586 146 L 586 179 L 262 179 L 262 150" fill="none" stroke="#F59E0B" stroke-opacity="0.78" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#loopArrowAmber)"/>
+    <rect x="354" y="168" width="140" height="21" rx="6" fill="#080D16" stroke="#3A2E16" stroke-width="1"/>
+    <text x="424" y="182" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="9.2" font-weight="700" fill="#FCD34D">loop until green</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="858.5" height="202.5" rx="18" fill="none" stroke="#233247" stroke-width="1.5"/>
+</svg>

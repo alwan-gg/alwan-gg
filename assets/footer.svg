@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="150" viewBox="0 0 860 150" role="img" aria-labelledby="footerTitle footerDesc">
+  <title id="footerTitle">Closing note</title>
+  <desc id="footerDesc">A quote that reads: The best technology is the one that solves the problem. Below it, a terminal prompt reading ship together and an open-to-collaboration line.</desc>
+
+  <defs>
+    <linearGradient id="footerBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070C15"/>
+      <stop offset="0.55" stop-color="#0A1220"/>
+      <stop offset="1" stop-color="#0B1726"/>
+    </linearGradient>
+    <radialGradient id="footerGlow" cx="50%" cy="0%" r="75%">
+      <stop offset="0" stop-color="#0EA5E9" stop-opacity="0.16"/>
+      <stop offset="0.6" stop-color="#10B981" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="footerGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#16243A" stroke-width="1" stroke-opacity="0.4"/>
+    </pattern>
+    <clipPath id="footerClip">
+      <rect x="0.75" y="0.75" width="858.5" height="148.5" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <rect width="860" height="150" fill="url(#footerBg)"/>
+    <rect width="860" height="150" fill="url(#footerGlow)"/>
+    <rect width="860" height="150" fill="url(#footerGrid)"/>
+
+    <text x="430" y="48" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-style="italic" fill="#E2E8F0">&#8220;The best technology is the one that solves the problem.&#8221;</text>
+
+    <text x="430" y="87" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13" font-weight="700"><tspan fill="#34D399">$</tspan><tspan fill="#94A3B8"> ship --together</tspan></text>
+    <rect x="502" y="75" width="8" height="15" rx="1.5" fill="#38BDF8">
+      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.48;0.52;0.98;1" dur="1.15s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="430" y="119" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="9.3" font-weight="700" letter-spacing="1.6" fill="#64748B">OPEN TO COLLABORATION · LET'S BUILD SOMETHING THAT WORKS</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="858.5" height="148.5" rx="18" fill="none" stroke="#233247" stroke-width="1.5"/>
+</svg>
