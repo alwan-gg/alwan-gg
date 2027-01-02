@@ -1,15 +1,13 @@
 <div align="center">
 
-<!-- Animated typing header -->
+<!-- Animated header -->
 <a href="https://github.com/alwan-gg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=760&lines=Tech+%26+Crypto+Enthusiast;Full-Stack+Developer;Building+Web+Apps+%26+Trading+Systems;Always+Learning%2C+Always+Building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3200&pause=900&color=36BCF7&center=true&vCenter=true&width=760&lines=Full-Stack+Developer+%26+Crypto+Builder;Building+Trading+Tools+%26+Automation;TypeScript+%C2%B7+Python+%C2%B7+Next.js+%C2%B7+Node.js;Always+Learning%2C+Always+Building" alt="Typing SVG" />
 </a>
 
 <br />
 
-<p>
-  <em>Kode, pasar, dan teknologi — tiga hal yang saya tekuni.</em>
-</p>
+<p><em>Code, markets, and technology — the three things I work on.</em></p>
 
 <!-- Social / contact -->
 <a href="https://github.com/alwan-gg">
@@ -27,18 +25,20 @@
 
 ---
 
-## Tentang Saya
+## About Me
 
 ```yaml
-nama      : Ahmad Alwan Dzaky
-fokus     : Full-Stack Development · Crypto · Automation · Robotics
-stack     : TypeScript · Python · Next.js · React · Node.js
-minat     : Trading Systems · Web3 · LLM/AI Tooling · DevOps
-prinsip   : do it what u wnna do.
-status    : Open to collaboration
+name: Ahmad Alwan Dzaky
+handle: alwan-gg
+role: Full-Stack Developer
+focus: Full-Stack Development · Crypto · Automation · Robotics
+stack: TypeScript · Python · Next.js · React · Node.js
+interests: Trading Systems · Web3 · LLM/AI Tooling · DevOps
+motto: Do what you want to do.
+status: Open to collaboration
 ```
 
-Saya gemar membangun produk yang berfungsi nyata, dari web app modern sampai sistem otomasi dan analisis pasar.
+I like building products that solve real problems — from modern web apps and trading dashboards to automation tools and market-analysis systems. Most of my work sits at the intersection of code, markets, and workflows that deserve to be faster and clearer.
 
 ---
 
@@ -46,7 +46,7 @@ Saya gemar membangun produk yang berfungsi nyata, dari web app modern sampai sis
 
 <div align="center">
 
-**Bahasa**
+**Languages**
 
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
@@ -81,24 +81,59 @@ Saya gemar membangun produk yang berfungsi nyata, dari web app modern sampai sis
 
 ---
 
-## Statistik GitHub
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>BTC OrderFlow</h3>
+      <p>Android order-flow charting app for <strong>BTCUSDT perpetual futures</strong> — Footprint, TPO, Smart DOM, CVD/OI flow, liquidity heatmap, and liquidation map in one self-contained app.</p>
+      <p>
+        <a href="https://github.com/alwan-gg/BTC-OrderFlow">
+          <img src="https://img.shields.io/badge/Repository-BTC--OrderFlow-181717?style=for-the-badge&logo=github&logoColor=white" alt="BTC OrderFlow repository" />
+        </a>
+        <a href="https://github.com/alwan-gg/BTC-OrderFlow/releases/tag/v1.7.0">
+          <img src="https://img.shields.io/badge/Release-v1.7.0-2EA043?style=for-the-badge&logo=github&logoColor=white" alt="BTC OrderFlow v1.7.0 release" />
+        </a>
+      </p>
+      <p><sub><code>Kotlin</code> · <code>Android WebView</code> · <code>HTML/CSS/JS</code></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Absorb &amp; Order Flow Radar</h3>
+      <p>24/7 altcoin scanner for <strong>absorption, CVD, and open interest</strong> across multiple timeframes, paired with a fast Next.js dashboard on Vercel.</p>
+      <p>
+        <a href="https://github.com/alwan-gg/absorb-radar">
+          <img src="https://img.shields.io/badge/Repository-absorb--radar-181717?style=for-the-badge&logo=github&logoColor=white" alt="Absorb Radar repository" />
+        </a>
+        <a href="https://absorb-radar.vercel.app">
+          <img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Absorb Radar live demo" />
+        </a>
+      </p>
+      <p><sub><code>Next.js</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Python</code></sub></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## GitHub Stats
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=alwan-gg&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alwan-gg&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+<img width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alwan-gg&theme=tokyonight" alt="GitHub profile summary" />
 
-<br />
+<br /><br />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=alwan-gg&theme=tokyonight&hide_border=true" alt="Streak Stats" />
+<img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alwan-gg&theme=tokyonight" alt="GitHub stats" />
+<img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alwan-gg&theme=tokyonight" alt="Repositories per language" />
 
-<br />
+<br /><br />
 
-<img src="https://github-profile-trophy.vercel.app/?username=alwan-gg&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="Trophies" />
+<img src="https://streak-stats.demolab.com?user=alwan-gg&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<br />
+<br /><br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=alwan-gg&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=alwan-gg&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" />
 
 </div>
 
@@ -111,7 +146,7 @@ Saya gemar membangun produk yang berfungsi nyata, dari web app modern sampai sis
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alwan-gg/alwan-gg/output/snake.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alwan-gg/alwan-gg/output/snake-light.svg" />
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/alwan-gg/alwan-gg/output/snake.svg" />
+  <img alt="Snake animation eating my GitHub contributions" src="https://raw.githubusercontent.com/alwan-gg/alwan-gg/output/snake.svg" />
 </picture>
 
 </div>
@@ -120,8 +155,8 @@ Saya gemar membangun produk yang berfungsi nyata, dari web app modern sampai sis
 
 <div align="center">
 
-### "Teknologi terbaik adalah yang menyelesaikan masalah."
+### "The best technology is the one that solves the problem."
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1500&color=8B949E&center=true&vCenter=true&width=600&lines=Terima+kasih+sudah+mampir+ke+sini.;Mari+kolaborasi+%F0%9F%9A%80" alt="Footer typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1500&color=8B949E&center=true&vCenter=true&width=600&lines=Thanks+for+stopping+by.;Let%27s+build+something+together." alt="Footer typing" />
 
 </div>
